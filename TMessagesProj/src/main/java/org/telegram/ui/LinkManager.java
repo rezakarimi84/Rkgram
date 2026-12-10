@@ -185,7 +185,7 @@ public class LinkManager {
     }
 
     private boolean handleTg(Uri uri) {
-        uri = Uri.parse(uri.toString().replaceFirst("(?i)^tg:(//)?sendgrams&", "tg://sendgrams?"));
+        uri = Uri.parse(uri.toString().replaceFirst("(?i)^tg:(//)?sendgrams&", "rk://sendgrams?"));
         uri = normalizeTgUri(uri);
 
         final List<String> _segments = uri.getPathSegments();
@@ -1897,7 +1897,7 @@ public class LinkManager {
                     break;
                 }
                 case "tg": {
-                    if (url.startsWith("tg:resolve") || url.startsWith("tg://resolve")) {
+                    if (url.startsWith("rk:resolve") || url.startsWith("rk://resolve")) {
                         return !TextUtils.isEmpty(uri.getQueryParameter("appname"));
                     }
                     break;

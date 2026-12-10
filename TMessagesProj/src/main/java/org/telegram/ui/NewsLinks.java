@@ -328,7 +328,7 @@ public class NewsLinks {
             }
         });
 
-        if (inAppBrowser && !isHashtag && !isMail && !str.startsWith("tg:") && fragment.getFragmentView() instanceof android.widget.FrameLayout) {
+        if (inAppBrowser && !isHashtag && !isMail && !str.startsWith("rk:") && fragment.getFragmentView() instanceof android.widget.FrameLayout) {
             options.add(R.drawable.outline_saved_24, getString(R.string.WebBookmarkAdd), () -> {
                 ArticleViewer.addBookmark(str, currentAccount(), (android.widget.FrameLayout) fragment.getFragmentView(), null, resourcesProvider);
             });

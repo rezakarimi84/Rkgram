@@ -98,7 +98,7 @@ public class GiftInfoBottomSheet extends BottomSheetWithRecyclerListView {
                 } else if (scheme.equals("tg")) {
                     String url = data.toString();
                     String lastPathSegment = data.getLastPathSegment();
-                    if (url.startsWith("tg:giftcode") || url.startsWith("tg://giftcode")) {
+                    if (url.startsWith("rk:giftcode") || url.startsWith("rk://giftcode")) {
                         if (lastPathSegment != null) {
                             show(LaunchActivity.getLastFragment(), lastPathSegment, progress);
                             return true;

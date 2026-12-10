@@ -170,7 +170,7 @@ public class GiftRecipientSheet extends BottomSheetWithRecyclerListView implemen
             }
         } else if (scheme.equals("tg")) {
             final String url = data.toString();
-            if (url.startsWith("tg:premium_multigift") || url.startsWith("tg://premium_multigift")) {
+            if (url.startsWith("rk:premium_multigift") || url.startsWith("rk://premium_multigift")) {
                 open();
                 return true;
             }

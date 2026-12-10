@@ -65,12 +65,12 @@ static int64_t engineKeyId(const uint8_t *key) {
 }
 
 static const char *const ENGINE_PRODUCTION_KEY = "-----BEGIN RSA PUBLIC KEY-----\n"
-                                                 "MIIBCgKCAQEA6LszBcC1LGzyr992NzE0ieY+BSaOW622Aa9Bd4ZHLl+TuFQ4lo4g\n"
-                                                 "5nKaMBwK/BIb9xUfg0Q29/2mgIR6Zr9krM7HjuIcCzFvDtr+L0GQjae9H0pRB2OO\n"
-                                                 "62cECs5HKhT5DZ98K33vmWiLowc621dQuwKWSQKjWf50XYFw42h21P2KXUGyp2y/\n"
-                                                 "+aEyZ+uVgLLQbRA1dEjSDZ2iGRy12Mk5gpYc397aYp438fsJoHIgJ2lgMv5h7WY9\n"
-                                                 "t6N/byY9Nw9p21Og3AoXSL2q/2IJ1WRUhebgAdGVMlV1fkuOQoEzR7EdpqtQD9Cs\n"
-                                                 "5+bfo3Nhmcyvk5ftB0WkJ9z6bNZ7yxrP8wIDAQAB\n"
+                                                 "MIIBCgKCAQEA7S+9DacUQWmcafFyQ7wcuLgN5vvQQaqh6oyGEZA/YDzrv1xdDyUM\n"
+                                                 "XOX5vQG8rs337N8C7NjnMRuLI67H//hfOJM5xvc9eaB5phnWeV+8w6N0IhLwlBYD\n"
+                                                 "AtJYdLIpWcSy6U7209g8mAw7GAhNKM+mS2LK4/LJHPC1cPcT6Sy/gkvc87vSNQ+E\n"
+                                                 "XrPqd30/06O9vfld3+Y6bzqRXLbjiKgG0hbVjDoy3M2VwgK8GWVsv4pSli3qnyor\n"
+                                                 "cqxo4WPNr2aSBDxW751rIQVp4x4I1gFgVYfXfbm6SjR0vv2NBR7SgIiiYjpp8uW1\n"
+                                                 "wzb967v4lCWOxugRfGiqcgaiQNNnDKS3kwIDAQAB\n"
                                                  "-----END RSA PUBLIC KEY-----";
 static const char *const ENGINE_TEST_KEY = "-----BEGIN RSA PUBLIC KEY-----\n"
                                            "MIIBCgKCAQEAyMEdY1aR+sCR3ZSJrtztKTKqigvO/vBfqACJLZtS7QMgCGXJ6XIR\n"

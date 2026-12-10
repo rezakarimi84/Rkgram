@@ -375,9 +375,9 @@ public class MusicPlayerService extends Service implements NotificationCenter.No
             }
             if (fromId != 0) {
                 if (owner.peer_id instanceof TLRPC.TL_peerUser) {
-                    intent.setData(Uri.parse("tg://openmessage?user_id=" + fromId + "&message_id=" + messageObject.getId()));
+                    intent.setData(Uri.parse("rk://openmessage?user_id=" + fromId + "&message_id=" + messageObject.getId()));
                 } else {
-                    intent.setData(Uri.parse("tg://openmessage?chat_id=" + fromId + "&message_id=" + messageObject.getId()));
+                    intent.setData(Uri.parse("rk://openmessage?chat_id=" + fromId + "&message_id=" + messageObject.getId()));
                 }
             }
         }
